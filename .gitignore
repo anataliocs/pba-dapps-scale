@@ -1,0 +1,60 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage and test output
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# dotenv environment files
+.env
+.env.*
+.env.local
+.env.*.local
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Package manager caches
+.pnpm-store/
+.npm/
+
+# Node REPL history
+.node_repl_history
+
+# Optional npm cache directory
+.npm-cache/
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+.tmp/
+
+# Project-specific generated files
+state.json
+state.binary
